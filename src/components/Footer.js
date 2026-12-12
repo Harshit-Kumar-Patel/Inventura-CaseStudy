@@ -7,7 +7,7 @@ const Footer = () => {
 
 
   const socialLinks = [
-    { icon: Github, href: 'https://github.com/Harhsit-Kumar-Patel', label: 'GitHub' },
+    { icon: Github, href: 'https://github.com/Harshit-Kumar-Patel', label: 'GitHub' },
     { icon: Linkedin, href: 'https://www.linkedin.com/in/harshit-patel-900729205/', label: 'LinkedIn' },
     { icon: Twitter, href: '#', label: 'Twitter' },
   ];
